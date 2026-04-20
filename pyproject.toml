@@ -1,0 +1,31 @@
+[project]
+name = "genomusic"
+version = "0.1.0"
+description = "Turn genomic files into lightweight, deterministic music from the terminal."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+keywords = ["genomics", "music", "midi", "bioinformatics", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Multimedia :: Sound/Audio :: MIDI",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "pysam>=0.23,<0.24",
+]
+
+[project.scripts]
+genomusic = "genomusic.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true

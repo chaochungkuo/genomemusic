@@ -1,0 +1,36 @@
+{
+  "title": "Genomusic: sample.fasta",
+  "tempo_bpm": 114,
+  "scale": "C pentatonic",
+  "source_path": "examples/input/sample.fasta",
+  "events": [
+    {
+      "start_beat": 0.0,
+      "duration_beats": 1.6,
+      "note": 57,
+      "velocity": 61,
+      "track": "chr1"
+    },
+    {
+      "start_beat": 0.125,
+      "duration_beats": 1.45,
+      "note": 57,
+      "velocity": 47,
+      "track": "chr1:harmony"
+    },
+    {
+      "start_beat": 0.75,
+      "duration_beats": 1.6,
+      "note": 62,
+      "velocity": 60,
+      "track": "chr2"
+    },
+    {
+      "start_beat": 0.875,
+      "duration_beats": 1.45,
+      "note": 69,
+      "velocity": 46,
+      "track": "chr2:harmony"
+    }
+  ]
+}

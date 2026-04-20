@@ -1,0 +1,36 @@
+{
+  "title": "GenomeMusic: sample.fastq",
+  "tempo_bpm": 116,
+  "scale": "C pentatonic",
+  "source_path": "sample.fastq",
+  "events": [
+    {
+      "start_beat": 0.0,
+      "duration_beats": 1.6,
+      "note": 62,
+      "velocity": 70,
+      "track": "reads_1-2"
+    },
+    {
+      "start_beat": 0.125,
+      "duration_beats": 1.45,
+      "note": 62,
+      "velocity": 56,
+      "track": "reads_1-2:harmony"
+    },
+    {
+      "start_beat": 0.7,
+      "duration_beats": 1.6,
+      "note": 50,
+      "velocity": 73,
+      "track": "reads_3-4"
+    },
+    {
+      "start_beat": 0.825,
+      "duration_beats": 1.45,
+      "note": 57,
+      "velocity": 59,
+      "track": "reads_3-4:harmony"
+    }
+  ]
+}

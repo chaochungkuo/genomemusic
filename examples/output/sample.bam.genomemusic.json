@@ -1,0 +1,29 @@
+{
+  "title": "GenomeMusic: sample.bam",
+  "tempo_bpm": 115,
+  "scale": "C pentatonic",
+  "source_path": "sample.bam",
+  "events": [
+    {
+      "start_beat": 0.0,
+      "duration_beats": 1.048,
+      "note": 69,
+      "velocity": 101,
+      "track": "chr1"
+    },
+    {
+      "start_beat": 0.6,
+      "duration_beats": 0.968,
+      "note": 62,
+      "velocity": 63,
+      "track": "chr1"
+    },
+    {
+      "start_beat": 1.201,
+      "duration_beats": 0.908,
+      "note": 55,
+      "velocity": 59,
+      "track": "chr2"
+    }
+  ]
+}

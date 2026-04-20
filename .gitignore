@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.mid
+*.wav
+*.genomemusic.json
+*.genomemusic.mid
+*.genomemusic.wav
+*.genomusic.json
+*.genomusic.mid
+*.genomusic.wav
+!examples/output/*.mid
+!examples/output/*.wav
+!examples/output/*.genomemusic.json
+!examples/output/*.genomemusic.mid
+!examples/output/*.genomemusic.wav
